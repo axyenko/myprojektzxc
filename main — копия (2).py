@@ -19,7 +19,7 @@ from aiogram.methods import SendGift
 # --- CONFIG ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PHOTO_PATH = os.path.join(BASE_DIR, "start.png")
-BOT_TOKEN: Final = "8021165557:AAGxJp5mEDsvZIfHVihwZuE8CnuiM8LdpWg"
+BOT_TOKEN: Final = "ВАШ ТОКЕН"
 ADMIN_ID: Final = 5968217997  # <--- ВСТАВЬ СВОЙ ID ТУТ
 
 SUPPORT_URL: Final = "https://t.me/StarGGamer_official"
